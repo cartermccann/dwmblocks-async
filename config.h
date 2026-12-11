@@ -23,9 +23,9 @@
     X("", "sb-mem",  10, 3)  \
     X("", "sb-bat",  30, 4)  \
     X("", "sb-net",  15, 5)  \
-    X("", "sb-mic",   0, 6)  \
-    X("", "sb-vol",   0, 7)  \
-    X("", "sb-notif", 0, 8)  \
+    X("", "sb-mic",   5, 6)  \
+    X("", "sb-vol",   5, 7)  \
+    X("", "sb-notif", 5, 8)  \
     X("", "sb-date", 20, 9)
 
 #endif  // CONFIG_H
